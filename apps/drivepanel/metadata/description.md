@@ -16,6 +16,11 @@
 - WebDAV per user at `/dav/`, so your phone can back up photos automatically
 - Disk full warnings at 85 % and 95 % (configurable), in the web, in the Android app and, optionally, by Telegram
 - Watch videos and listen to music without downloading them
+- View and edit PDF, Word and Excel documents in the browser (write, draw or sign PDFs)
+- Search inside the open folder or everywhere; sort and group by date, day, month, year or type
+- Download folders as they are (no .zip)
+- Sync folders from your PC, tablet or phone (from the browser, or with the Windows program)
+- Quick account switching, a recovery code if you forget your user or password, and a "What's new" window after every update
 - Installable on your phone as an app (PWA), plus an Android app
 
 ## Phone backup
