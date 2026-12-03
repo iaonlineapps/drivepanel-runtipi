@@ -6,8 +6,8 @@
   "exposable": true,
   "dynamic_config": true,
   "port": 8590,
-  "tipi_version": 2,
-  "version": "1.0.9",
+  "tipi_version": 3,
+  "version": "1.0.27",
   "categories": ["data", "photography"],
   "description": "Your own lightweight Google Drive at home, made for the Raspberry Pi and any small home server. In English and Spanish.",
   "short_desc": "Your own lightweight Google Drive at home.",
@@ -34,6 +34,6 @@
     }
   ],
   "created_at": 1795481421162,
-  "updated_at": 1795536299781,
+  "updated_at": 1796339161522,
   "min_tipi_version": "4.5.0"
 }
